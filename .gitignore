@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+*.pkl
+ai-engine-ml/models/
+*.pem
+*.key
+*.crt
+*.log
+logs/
+.DS_Store
+Thumbs.db
