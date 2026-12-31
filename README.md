@@ -85,4 +85,4 @@ cd backend && npm test
 
 ## Droits
 
-Tous droits réservés.
+Code publié pour lecture et évaluation. Tous droits réservés, voir [LICENSE](LICENSE).
